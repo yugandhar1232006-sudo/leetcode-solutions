@@ -8,8 +8,8 @@
 Array, Greedy, Sorting, Heap (Priority Queue)
 
 ### 🚀 Performance
-- **Runtime:** 115 ms
-- **Memory:** 301.3 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
